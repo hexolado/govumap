@@ -1,0 +1,23 @@
+{
+  "rules": {
+    "reports": {
+      ".read": true,
+      "$id": {
+        ".write": "newData.exists() && (!data.exists() || (newData.child('lat').val() === data.child('lat').val() && newData.child('lng').val() === data.child('lng').val() && newData.child('createdAt').val() === data.child('createdAt').val() && newData.child('photo').val() === data.child('photo').val() && newData.child('place').val() === data.child('place').val() && newData.child('note').val() === data.child('note').val() && newData.child('cattle').val() === data.child('cattle').val() && newData.child('foodInPlastic').val() === data.child('foodInPlastic').val() && newData.child('size').val() === data.child('size').val()))",
+        ".validate": "newData.hasChildren(['lat', 'lng', 'createdAt', 'cattle', 'foodInPlastic', 'size', 'status'])",
+        "lat": { ".validate": "newData.isNumber() && newData.val() >= -90 && newData.val() <= 90" },
+        "lng": { ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180" },
+        "createdAt": { ".validate": "newData.isNumber() && (data.exists() || (newData.val() > now - 600000 && newData.val() < now + 600000))" },
+        "cattle": { ".validate": "newData.isBoolean()" },
+        "foodInPlastic": { ".validate": "newData.isBoolean()" },
+        "size": { ".validate": "newData.val() === 'small' || newData.val() === 'medium' || newData.val() === 'large'" },
+        "status": { ".validate": "newData.val() === 'open' || newData.val() === 'cleared'" },
+        "clearedAt": { ".validate": "newData.isNumber()" },
+        "place": { ".validate": "newData.isString() && newData.val().length <= 80" },
+        "note": { ".validate": "newData.isString() && newData.val().length <= 300" },
+        "photo": { ".validate": "newData.isString() && newData.val().length <= 600000" },
+        "$other": { ".validate": false }
+      }
+    }
+  }
+}
