@@ -3,19 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>Report a pile | Govu Map</title>
   <meta name="description" content="Report a garbage pile that cattle can reach.">
   <meta name="theme-color" content="#354024">
-  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="images/icon-192.png">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="stylesheet" href="leaflet.css">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
   <header class="site-head">
     <div class="wrap">
       <a class="brand" href="index.html">Govu Map</a>
+
       <nav aria-label="Main">
         <a href="report.html" aria-current="page">Report</a>
         <a href="map.html">Map</a>
@@ -23,60 +29,128 @@
       </nav>
     </div>
   </header>
+
   <main class="wrap narrow">
+
     <div id="report-page" class="page">
+
       <h1>Report a pile</h1>
       <p>Only the location is required. A photo helps the crew find the pile.</p>
+
       <form id="report-form">
+
         <fieldset>
           <legend>Photo</legend>
-          <div class="file"><span class="button plain" aria-hidden="true">Add a photo</span><input id="photo" type="file" accept="image/*" aria-label="Add a photo of the pile"></div>
+
+          <div class="file">
+            <span class="button plain" aria-hidden="true">Add a photo</span>
+            <input
+              id="photo"
+              type="file"
+              accept="image/*"
+              aria-label="Add a photo of the pile"
+            >
+          </div>
+
           <p>Keep faces and number plates out of the photo.</p>
+
           <div id="preview"></div>
           <p id="photo-error" class="error" role="alert"></p>
         </fieldset>
+
         <fieldset>
           <legend>Location</legend>
-          <p class="actions"><button type="button" id="locate" class="button">Use my location</button><button type="button" id="centre" class="link">Place pin at map centre</button></p>
-          <p id="where-status" role="status">Or tap the map where the pile is.</p>
-          <div id="pin-map" role="application" aria-label="Map for placing the pin"></div>
+
+          <p class="actions">
+            <button type="button" id="locate" class="button">Use my location</button>
+            <button type="button" id="centre" class="link">Place pin at map centre</button>
+          </p>
+
+          <p id="where-status" role="status">
+            Or tap the map where the pile is.
+          </p>
+
+          <div
+            id="pin-map"
+            role="application"
+            aria-label="Map for placing the pin"
+          ></div>
+
           <p id="where-error" class="error" role="alert"></p>
-          <label class="field">Landmark (optional)<input name="place" maxlength="80" autocomplete="off"></label>
+
+          <label class="field">
+            Landmark (optional)
+            <input name="place" maxlength="80" autocomplete="off">
+          </label>
         </fieldset>
+
         <fieldset>
           <legend>What did you see?</legend>
-          <label class="check"><input type="checkbox" name="foodInPlastic">Food waste inside plastic bags</label>
-          <label class="check"><input type="checkbox" name="cattle">Cattle at the pile or nearby</label>
+
+          <label class="check">
+            <input type="checkbox" name="foodInPlastic">
+            Food waste inside plastic bags
+          </label>
+
+          <label class="check">
+            <input type="checkbox" name="cattle">
+            Cattle at the pile or nearby
+          </label>
         </fieldset>
+
         <fieldset>
           <legend>How big is the pile?</legend>
+
           <div class="radios">
-            <label class="check"><input type="radio" name="size" value="small">A few bags</label>
-            <label class="check"><input type="radio" name="size" value="medium" checked>Fills a crate or two</label>
-            <label class="check"><input type="radio" name="size" value="large">Bigger than that</label>
+            <label class="check">
+              <input type="radio" name="size" value="small">
+              A few bags
+            </label>
+
+            <label class="check">
+              <input type="radio" name="size" value="medium" checked>
+              Fills a crate or two
+            </label>
+
+            <label class="check">
+              <input type="radio" name="size" value="large">
+              Bigger than that
+            </label>
           </div>
-          <label class="field">Note for the crew (optional)<textarea name="note" rows="3" maxlength="300"></textarea></label>
+
+          <label class="field">
+            Note for the crew (optional)
+            <textarea name="note" rows="3" maxlength="300"></textarea>
+          </label>
         </fieldset>
+
         <div>
           <button id="send" class="button">Send report</button>
           <p id="send-error" class="error" role="alert"></p>
         </div>
+
       </form>
     </div>
+
     <section id="done" hidden></section>
+
   </main>
+
   <footer class="site-foot">
     <div class="wrap">
       <p>Govu Map is a student prototype by G. Aravindan, CSE A Sec. “Govu” is Kannada for cow.</p>
       <p>It is not a BBMP service.</p>
     </div>
   </footer>
+
   <div id="toast" role="status"></div>
-  <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="js/config.js"></script>
-  <script src="js/risk.js"></script>
-  <script src="js/store.js"></script>
-  <script src="js/common.js"></script>
-  <script src="js/report.js"></script>
+
+  <script src="leaflet.js"></script>
+  <script src="config.js"></script>
+  <script src="risk.js"></script>
+  <script src="store.js"></script>
+  <script src="common.js"></script>
+  <script src="report.js"></script>
+
 </body>
 </html>
