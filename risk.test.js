@@ -1,7 +1,7 @@
 // Run with: node --test tests/risk.test.js
 const test = require("node:test");
 const assert = require("node:assert");
-const risk = require("../js/risk.js");
+const risk = require("./risk.js");
 
 const cfg = { clusterRadius: 50, highFrom: 65, mediumFrom: 40,
   weights: { foodInPlastic: 30, cattleSeen: 25, repeatReports: 20, waiting: 15, pileSize: 10 } };

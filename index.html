@@ -3,23 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
   <title>Govu Map: clear garbage before cattle eat it</title>
   <meta name="description" content="Report garbage piles that cattle can reach in Bengaluru, so the riskiest are cleared first.">
   <meta name="theme-color" content="#354024">
-
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon-192.png">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
   <header class="site-head">
     <div class="wrap">
       <a class="brand" href="index.html">Govu Map</a>
-
       <nav aria-label="Main">
         <a href="report.html">Report</a>
         <a href="map.html">Map</a>
@@ -27,138 +22,69 @@
       </nav>
     </div>
   </header>
-
   <main>
-
     <section class="hero">
       <div class="hero-grid">
-
         <div class="hero-text">
           <h1>Clear the bag before the cow finds it</h1>
-
-          <p>
-            Free-roaming dairy cattle in Bengaluru swallow plastic bags
-            to reach the food inside. Report a pile and it joins a
-            priority list for clearance.
-          </p>
-
-          <p class="actions">
-            <a class="button" href="report.html">Report a pile</a>
-            <a href="map.html">See the map</a>
-          </p>
+          <p>Free-roaming dairy cattle in Bengaluru swallow plastic bags to reach the food inside. Report a pile and it joins a priority list for clearance.</p>
+          <p class="actions"><a class="button" href="report.html">Report a pile</a><a href="map.html">See the map</a></p>
         </div>
-
-        <img
-          src="field-visit.jpg"
-          width="960"
-          height="735"
-          alt="A cow eating from a crate of plastic and food waste on a pavement in Raghuvanahalli"
-        >
-
+        <img src="field-visit.jpg" width="960" height="735" alt="A cow eating from a crate of plastic and food waste on a pavement in Raghuvanahalli">
       </div>
     </section>
 
     <section class="section wrap split">
       <div>
         <h2>Clear these first</h2>
-        <p>
-          Open piles, ranked by how likely cattle are to eat plastic there.
-          100 is the highest risk.
-        </p>
+        <p>Open piles, ranked by how likely cattle are to eat plastic there. 100 is the highest risk.</p>
         <div id="notice" class="notice"></div>
       </div>
-
       <ol id="top-list" class="ranked"></ol>
     </section>
 
     <section class="section tan">
       <div class="wrap split">
-
         <div>
           <h2>What we saw in Raghuvanahalli</h2>
           <p>Direct field observation, 15 December 2026.</p>
         </div>
-
         <ul class="seen">
           <li>A free-roaming cow was eating plastic waste from a roadside garbage pile.</li>
           <li>The plastic was mixed with food scraps. The cow swallowed the bag whole to reach the food.</li>
           <li>The garbage was fresh and unsegregated, with no cattle-proof bin or barrier nearby.</li>
           <li>No farmer was present. Cattle are reported to roam to offset feed costs.</li>
         </ul>
-
       </div>
     </section>
 
     <section class="section wrap">
       <h2>From photo to clean street</h2>
-
       <ol class="steps">
-        <li>
-          <h3>Report</h3>
-          <p>Send a photo, the location, and whether cattle are nearby.</p>
-        </li>
-
-        <li>
-          <h3>Score</h3>
-          <p>Nearby reports join into one hotspot with a risk score.</p>
-        </li>
-
-        <li>
-          <h3>Clear</h3>
-          <p>BBMP crews get the list with the riskiest piles on top.</p>
-        </li>
-
-        <li>
-          <h3>Measure</h3>
-          <p>The pilot tracks how fast piles are cleared and how many remain.</p>
-        </li>
+        <li><h3>Report</h3><p>Send a photo, the location, and whether cattle are nearby.</p></li>
+        <li><h3>Score</h3><p>Nearby reports join into one hotspot with a risk score.</p></li>
+        <li><h3>Clear</h3><p>BBMP crews get the list with the riskiest piles on top.</p></li>
+        <li><h3>Measure</h3><p>The pilot tracks how fast piles are cleared and how many remain.</p></li>
       </ol>
     </section>
 
     <section class="section wrap" style="padding-top:0">
       <h2>Why current methods fall short</h2>
-
       <table class="table">
-        <thead>
-          <tr>
-            <th scope="col">Method</th>
-            <th scope="col">How it works</th>
-            <th scope="col">Where it falls short</th>
-          </tr>
-        </thead>
-
+        <thead><tr><th scope="col">Method</th><th scope="col">How it works</th><th scope="col">Where it falls short</th></tr></thead>
         <tbody>
-          <tr>
-            <th scope="row">Farmers supervise cattle</th>
-            <td data-label="How it works">Cattle are herded or tethered during foraging hours</td>
-            <td data-label="Falls short">Takes too much labour to scale across the city</td>
-          </tr>
-
-          <tr>
-            <th scope="row">BBMP street sweeping</th>
-            <td data-label="How it works">Crews sweep and collect street waste daily</td>
-            <td data-label="Falls short">Waste is not segregated at source, so plastic stays within reach</td>
-          </tr>
-
-          <tr>
-            <th scope="row">Rumenotomy surgery</th>
-            <td data-label="How it works">Vets remove plastic masses from affected cows</td>
-            <td data-label="Falls short">Expensive, and only after the plastic has been eaten</td>
-          </tr>
+          <tr><th scope="row">Farmers supervise cattle</th><td data-label="How it works">Cattle are herded or tethered during foraging hours</td><td data-label="Falls short">Takes too much labour to scale across the city</td></tr>
+          <tr><th scope="row">BBMP street sweeping</th><td data-label="How it works">Crews sweep and collect street waste daily</td><td data-label="Falls short">Waste is not segregated at source, so plastic stays within reach</td></tr>
+          <tr><th scope="row">Rumenotomy surgery</th><td data-label="How it works">Vets remove plastic masses from affected cows</td><td data-label="Falls short">Expensive, and only after the plastic has been eaten</td></tr>
         </tbody>
       </table>
     </section>
-
   </main>
-
-
-  <div id="toast" role="status"></div>
-
+<div id="toast" role="status"></div>
   <script src="config.js"></script>
   <script src="risk.js"></script>
   <script src="store.js"></script>
   <script src="common.js"></script>
   <script src="home.js"></script>
-
 </body>
 </html>

@@ -3,24 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
   <title>Pilot results | Govu Map</title>
   <meta name="description" content="How quickly reported piles are cleared.">
   <meta name="theme-color" content="#354024">
-
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon-192.png">
   <link rel="manifest" href="manifest.webmanifest">
-
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
   <header class="site-head">
     <div class="wrap">
       <a class="brand" href="index.html">Govu Map</a>
-
       <nav aria-label="Main">
         <a href="report.html">Report</a>
         <a href="map.html">Map</a>
@@ -28,114 +22,39 @@
       </nav>
     </div>
   </header>
-
   <main class="wrap page">
-
     <h1>Is it working?</h1>
-
-    <p>
-      The two-week pilot in one ward tracks two things:
-      how long a reported pile waits, and how many piles still
-      offer cattle food in plastic.
-    </p>
-
+    <p>The two-week pilot in one ward tracks two things: how long a reported pile waits, and how many piles still offer cattle food in plastic.</p>
     <div id="notice" class="notice"></div>
-
     <dl class="figures">
-
-      <div>
-        <dt>Typical time from report to clearance (median)</dt>
-        <dd id="median"></dd>
-      </div>
-
-      <div>
-        <dt>Cleared piles done within 24 hours</dt>
-        <dd id="within"></dd>
-      </div>
-
-      <div>
-        <dt>Reports cleared</dt>
-        <dd id="cleared"></dd>
-      </div>
-
+      <div><dt>Typical time from report to clearance (median)</dt><dd id="median"></dd></div>
+      <div><dt>Cleared piles done within 24 hours</dt><dd id="within"></dd></div>
+      <div><dt>Reports cleared</dt><dd id="cleared"></dd></div>
     </dl>
-
     <h2>Open reports of food in plastic</h2>
-
     <p id="trend"></p>
-
     <ol id="bars" class="bars"></ol>
-
-    <p class="caption">
-      Open at the end of each day, last 14 days. The last bar is today.
-    </p>
-
+    <p class="caption">Open at the end of each day, last 14 days. The last bar is today.</p>
     <section class="formula">
-
       <h2>How the risk score works</h2>
-
       <table class="table">
-
-        <thead>
-          <tr>
-            <th scope="col">What counts</th>
-            <th scope="col">Most points</th>
-            <th scope="col">When</th>
-          </tr>
-        </thead>
-
+        <thead><tr><th scope="col">What counts</th><th scope="col">Most points</th><th scope="col">When</th></tr></thead>
         <tbody>
-
-          <tr>
-            <th scope="row">Food in plastic bags</th>
-            <td data-label="Most points">30</td>
-            <td data-label="When">Any report mentions it</td>
-          </tr>
-
-          <tr>
-            <th scope="row">Cattle seen</th>
-            <td data-label="Most points">25</td>
-            <td data-label="When">Any report mentions it</td>
-          </tr>
-
-          <tr>
-            <th scope="row">Repeat reports</th>
-            <td data-label="Most points">20</td>
-            <td data-label="When">Five or more within 50 m</td>
-          </tr>
-
-          <tr>
-            <th scope="row">Time waiting</th>
-            <td data-label="Most points">15</td>
-            <td data-label="When">72 hours or longer</td>
-          </tr>
-
-          <tr>
-            <th scope="row">Pile size</th>
-            <td data-label="Most points">10</td>
-            <td data-label="When">Large pile; medium gets 5</td>
-          </tr>
-
+          <tr><th scope="row">Food in plastic bags</th><td data-label="Most points">30</td><td data-label="When">Any report mentions it</td></tr>
+          <tr><th scope="row">Cattle seen</th><td data-label="Most points">25</td><td data-label="When">Any report mentions it</td></tr>
+          <tr><th scope="row">Repeat reports</th><td data-label="Most points">20</td><td data-label="When">Five or more within 50 m</td></tr>
+          <tr><th scope="row">Time waiting</th><td data-label="Most points">15</td><td data-label="When">72 hours or longer</td></tr>
+          <tr><th scope="row">Pile size</th><td data-label="Most points">10</td><td data-label="When">Large pile; medium gets 5</td></tr>
         </tbody>
-
       </table>
-
-      <p style="margin-top:1rem">
-        65 and above is high risk, 40 to 64 is medium.
-        These weights are starting assumptions, to be checked against pilot data.
-      </p>
-
+      <p style="margin-top:1rem">65 and above is high risk, 40 to 64 is medium. These weights are starting assumptions, to be checked against pilot data.</p>
     </section>
-
   </main>
-
-  <div id="toast" role="status"></div>
-
+<div id="toast" role="status"></div>
   <script src="config.js"></script>
   <script src="risk.js"></script>
   <script src="store.js"></script>
   <script src="common.js"></script>
   <script src="pilot.js"></script>
-
 </body>
 </html>

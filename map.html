@@ -3,25 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
   <title>Hotspot map | Govu Map</title>
   <meta name="description" content="Open garbage hotspots ranked by risk to cattle.">
   <meta name="theme-color" content="#354024">
-
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon-192.png">
   <link rel="manifest" href="manifest.webmanifest">
-
   <link rel="stylesheet" href="leaflet.css">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
   <header class="site-head">
     <div class="wrap">
       <a class="brand" href="index.html">Govu Map</a>
-
       <nav aria-label="Main">
         <a href="report.html">Report</a>
         <a href="map.html" aria-current="page">Map</a>
@@ -29,59 +23,28 @@
       </nav>
     </div>
   </header>
-
   <main class="map-page">
-
-    <div
-      id="map"
-      role="region"
-      aria-label="Map of open hotspots"
-    ></div>
-
+    <div id="map" role="region" aria-label="Map of open hotspots"></div>
     <section class="panel">
-
       <h1>Clear these first</h1>
-
       <div id="notice" class="notice"></div>
-
       <p id="count" role="status"></p>
-
       <div class="tools">
-
-        <label>
-          Risk
-          <select id="level">
-            <option value="all">All</option>
-            <option value="high">High</option>
-            <option value="medium">Medium</option>
-            <option value="low">Low</option>
-          </select>
+        <label>Risk
+          <select id="level"><option value="all">All</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option></select>
         </label>
-
-        <button type="button" id="share" class="link">
-          Send list on WhatsApp
-        </button>
-
-        <button type="button" id="csv" class="link">
-          Download CSV
-        </button>
-
+        <button type="button" id="share" class="link">Send list on WhatsApp</button>
+        <button type="button" id="csv" class="link">Download CSV</button>
       </div>
-
       <ol id="hotspots" class="ranked"></ol>
-
     </section>
-
   </main>
-
   <div id="toast" role="status"></div>
-
   <script src="leaflet.js"></script>
   <script src="config.js"></script>
   <script src="risk.js"></script>
   <script src="store.js"></script>
   <script src="common.js"></script>
   <script src="map.js"></script>
-
 </body>
 </html>

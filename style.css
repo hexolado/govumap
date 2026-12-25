@@ -9,7 +9,7 @@
 }
 @font-face {
   font-family: "Anek Latin"; font-weight: 100 800; font-stretch: 75% 125%; font-display: swap;
-  src: url("../vendor/fonts/anek-latin.woff2") format("woff2");
+  src: url("anek-latin.woff2") format("woff2");
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
@@ -181,5 +181,5 @@ option { background: var(--bone); color: var(--kombu); }
 .leaflet-bar a.leaflet-disabled { background: var(--tan); color: var(--moss); }
 .leaflet-marker-icon.score { font-size: 1.25rem; border-color: var(--kombu); }
 .leaflet-marker-icon.score.high { border-color: var(--bone); }
-.pin { background: url("../images/pin.svg") center / contain no-repeat; }
+.pin { background: url("pin.svg") center / contain no-repeat; }
 @media print { .site-head, #map, .tools, .panel .actions, .site-foot, #toast { display: none; } .map-page { display: block; height: auto; } .panel { overflow: visible; } }

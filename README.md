@@ -30,14 +30,14 @@ There is nothing to install or build.
 **Shared mode** is needed for the pilot, so everyone sees the same reports:
 
 1. Create a project at <https://console.firebase.google.com> and add a **Realtime Database**.
-2. Paste `firebase/database.rules.json` into its **Rules** tab and publish.
-3. Copy the database address into `firebaseUrl` in `js/config.js`.
+2. Paste `database.rules.json` into its **Rules** tab and publish.
+3. Copy the database address into `firebaseUrl` in `config.js`.
 
 In shared mode anyone with the link can read reports, add one, or mark one cleared. That suits a small supervised pilot. Add crew sign-in before wider use.
 
 ## Change the settings
 
-`js/config.js` holds the map centre, WhatsApp number, hotspot radius and risk weights. If you change the weights, update the table in `pilot.html` too.
+`config.js` holds the map centre, WhatsApp number, hotspot radius and risk weights. If you change the weights, update the table in `pilot.html` too.
 
 ## Not included yet
 
@@ -46,11 +46,11 @@ In shared mode anyone with the link can read reports, add one, or mark one clear
 
 ## Colours
 
-Café Noir `#4C3D19`, Kombu Green `#354024`, Moss Green `#889063`, Tan `#CFBB99`, Bone `#E5D7C4`. They are set once at the top of `css/style.css`; map tiles are recoloured in `js/common.js`.
+Café Noir `#4C3D19`, Kombu Green `#354024`, Moss Green `#889063`, Tan `#CFBB99`, Bone `#E5D7C4`. They are set once at the top of `style.css`; map tiles are recoloured in `common.js`.
 
 ## Test the scoring
 
-`node --test tests/risk.test.js`
+`node --test risk.test.js`
 
 ## Credits
 
